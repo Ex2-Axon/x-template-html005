@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leo Metropolis - อาณาจักรแห่งราชสีห์ผู้สง่างาม</title>
+  <link rel="stylesheet" href="assets/tailwind.min.css">
+  <link rel="stylesheet" href="assets/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="assets/load-components.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body class="page-body">
+  <div class="page-container">
+    <div data-include="components/header.html"></div>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span>🔥</span>
+            <strong>ดินแดนแห่งไฟรุ่งโรจน์</strong>
+          </div>
+          <h1 class="hero-title">THE LEO CITY</h1>
+          <p class="hero-copy">
+            ก้าวสู่มหานครแห่งดวงตะวัน ที่หลอมรวมเอกลักษณ์ความกล้าหาญ ความสง่างามดั่งราชสีห์ และความทะเยอทะยานที่พร้อมจะสร้างจุดสนใจสู่เวทีระดับโลก
+          </p>
+          <div class="hero-actions">
+            <a href="#districts" class="button">สำรวจย่านต่าง ๆ</a>
+            <a href="#oracle" class="button-secondary">อธิษฐานต่อไพ่พยากรณ์เมือง</a>
+            <button class="button-secondary" type="button" onclick="toggleMayorChat()">เข้าเฝ้าหารือเจ้าเมือง</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="about">
+        <div class="section-head">
+          <span class="meta-label">Zodiac Legacy</span>
+          <h2>อัตลักษณ์อันโดดเด่นของประชากร</h2>
+          <p>สถาปัตยกรรมทางจิตวิญญาณและความคิดสร้างสรรค์ของชาวเมืองสิงโตผู้ขับเคลื่อนด้วยพลังธาตุไฟ</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon">👑</div>
+            <h3>ความเป็นผู้นำและความสง่างาม</h3>
+            <p>ประชากรเกิดมาพร้อมสัญชาตญาณของการเป็นผู้ดูแลปกป้องผู้อื่น มีความทะเยอทะยานที่แรงกล้า มักเป็นเป้าสายตาและเป็นจุดศูนย์กลางของสปอตไลท์ความสนใจ</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">❤️</div>
+            <h3>ใจกว้างและซื่อสัตย์</h3>
+            <p>สัจจะและความจริงใจคือหัวใจสำคัญของการอาศัยในเมืองนี้ มีการรักพวกรักพ้องอย่างดีเยี่ยม จริงใจอย่างลึกซึ้งกับมิตรสหายและคนรัก พร้อมมอบความภักดีและปกป้องทุกคน</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">✨</div>
+            <h3>ความคิดสร้างสรรค์และพลังงานสูง</h3>
+            <p>เมืองที่เต็มไปด้วยความร่าเริง อบอุ่น และกระตือรือร้นดั่งเปลวไฟที่เผาผลาญแรงผลักดันด้านบวก มีอารมณ์ขันเพื่อเชื่อมต่อผู้คน และกล้าแสดงออกอย่างมีเสน่ห์เฉพาะตัว</p>
+          </article>
+        </div>
+
+        <div class="callout">
+          <h4>จุดเตือนภัย: พื้นที่อ่อนไหวของเมือง</h4>
+          <p>พลังอำนาจและความทระนงที่มากเกินไปอาจสร้างความดื้อรั้น ความไม่ยอมใคร หลงทางในความหยิ่งยะโสของตนเอง หรือเจ้าอารมณ์ในบางคราวที่สิ่งต่าง ๆ ไม่เป็นไปตามการควบคุม</p>
+          <span>ควรระวังภัยความมั่นใจล้น</span>
+        </div>
+      </section>
+
+      <section class="section" id="districts">
+        <div class="section-head">
+          <span class="meta-label">Interactive Experience</span>
+          <h2>ผังเมืองจำลอง 4 เขตปกครอง</h2>
+          <p>สถาปัตยกรรมเมืองจำลองของ Leo Metropolis คัดสรรจุดเด่นและพรสวรรค์ของราศีสิงห์มาจัดแบ่งสัดส่วนเพื่อพัฒนาคุณภาพชีวิต</p>
+        </div>
+
+        <div class="district-panel">
+          <div class="tab-list">
+            <button onclick="changeDistrict('royal')" id="tab-royal" class="district-tab active">
+              <div class="card-icon">🏛️</div>
+              <h4>1. เขตพิทักษ์และสยามมงกุฎ</h4>
+              <small>ความสง่างาม • การปกป้องดูแล • อำนาจนำ</small>
+            </button>
+            <button onclick="changeDistrict('theatre')" id="tab-theatre" class="district-tab">
+              <div class="card-icon">🎭</div>
+              <h4>2. ลานดนตรีส่องสปอตไลท์</h4>
+              <small>ความบันเทิง • ศิลปะ • การแสดง</small>
+            </button>
+            <button onclick="changeDistrict('meditation')" id="tab-meditation" class="district-tab">
+              <div class="card-icon">🧘</div>
+              <h4>3. สถาบันควบคุมระดับเพลิงอารมณ์</h4>
+              <small>การผ่อนคลาย • สมาธิ • สมดุลใจ</small>
+            </button>
+            <button onclick="changeDistrict('embassy')" id="tab-embassy" class="district-tab">
+              <div class="card-icon">🤝</div>
+              <h4>4. ท่ากัลยาณมิตรสากล</h4>
+              <small>การทูต • มิตรต่างราศี • พันธมิตร</small>
+            </button>
+          </div>
+
+          <div class="district-detail" id="district-screen">
+            <span class="detail-tag">เขตบริการหลัก</span>
+            <h3 class="detail-title">1. เขตพิทักษ์และสยามมงกุฎ</h3>
+            <p class="detail-copy">ศูนย์กลางแห่งการนำพาความรุ่งโรจน์ของ Leo Metropolis เป็นย่านที่มีสถาปัตยกรรมอันโอ่อ่าและยิ่งใหญ่ที่สุดในเมือง มุ่งเน้นไปที่งานบริหารจัดการความปลอดภัย คอยให้ความช่วยเหลือดูแลปกป้องมิตรประเทศและผู้อาศัย เพื่อแสดงภาวะผู้นำที่แท้จริง</p>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <span class="detail-label">ภารกิจหลักประจำย่าน</span>
+                <div class="detail-value">นำทางและคุ้มครองรักษาความสงบ</div>
+              </div>
+              <div class="detail-card">
+                <span class="detail-label">ประเภทบุคคลที่รองรับ</span>
+                <div class="detail-value">ผู้นำฝ่ายบริหาร, ผู้ปกป้อง</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="relations">
+        <div class="section-head">
+          <span class="meta-label">Lifestyle Guide</span>
+          <h2>รักและการงานของชาวสิงโต</h2>
+          <p>สถิติมุมมองชีวิต สัมพันธภาพเชิงโรแมนติก และการเลือกเส้นทางสร้างอำนาจหน้าที่การงานเพื่อบรรลุความสมบูรณ์แบบ</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="glass-panel">
+            <div class="panel-icon">❤️</div>
+            <h3 class="panel-title">ความรักและคู่รัก</h3>
+            <p class="panel-copy">ด้วยพลังที่เปี่ยมล้นไปด้วยธาตุไฟ ชาวสิงโตในด้านความรักจะแสดงออกแบบโรแมนติก มั่นคง และจริงใจอย่างที่สุด พวกเขามีความหวงแหนและพร้อมปกป้องคนรักอย่างดุดัน</p>
+          </article>
+
+          <article class="glass-panel">
+            <div class="panel-icon">💼</div>
+            <h3 class="panel-title">ทิศทางหน้าที่การงาน</h3>
+            <p class="panel-copy">ชาวราศีนี้จะฉายแสงได้ดีที่สุดในงานที่ต้องใช้ภาวะผู้นำ หรืองานที่ได้รับการแสดงออกความสามารถและศักยภาพอย่างอิสระไร้กรอบ</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="alliance">
+        <div class="section-head">
+          <span class="meta-label">Astral Compatibility</span>
+          <h2>สมาคมพันธมิตรดวงดาว</h2>
+          <p>กดเลือกราศีด้านล่างเพื่อตรวจสอบดวงชะตาความเข้ากันได้กับการประสานงานใน Leo Metropolis</p>
+        </div>
+
+        <div class="alliance-panel">
+          <div class="alliance-grid">
+            <button onclick="calculateMatch('aries')" class="alliance-btn" id="btn-aries">
+              <div>♈</div>
+              <span>ราศีเมษ</span>
+              <span class="tag-line">ธาตุไฟ</span>
+            </button>
+            <button onclick="calculateMatch('sagittarius')" class="alliance-btn" id="btn-sagittarius">
+              <div>♐</div>
+              <span>ราศีธนู</span>
+              <span class="tag-line">ธาตุไฟ</span>
+            </button>
+            <button onclick="calculateMatch('gemini')" class="alliance-btn" id="btn-gemini">
+              <div>♊</div>
+              <span>ราศีเมถุน</span>
+              <span class="tag-line">ธาตุลม</span>
+            </button>
+            <button onclick="calculateMatch('virgo')" class="alliance-btn" id="btn-virgo">
+              <div>♍</div>
+              <span>ราศีกันย์</span>
+              <span class="tag-line">ธาตุดิน</span>
+            </button>
+          </div>
+
+          <div class="match-result" id="match-screen">
+            <p class="match-score" id="score-text">0%</p>
+            <h3 class="match-title" id="partner-title">มิตรแท้ที่สมบูรณ์แบบ</h3>
+            <p class="match-description" id="partner-desc">พลังงานเกื้อหนุนที่ดีทำให้การอยู่ร่วมกันเต็มเปี่ยมไปด้วยความมั่นคงและจินตนาการ</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="temple">
+        <div class="section-head">
+          <span class="meta-label">Daily Oracle Tarot</span>
+          <h2>วิหารทำนายความรุ่งโรจน์</h2>
+          <p>เพ่งสมาธิไปที่คำตอบที่ต้องการและคลิกที่การ์ดเพื่อสุ่มเปิดคำทำนายประจำวันของคุณ</p>
+        </div>
+
+        <div class="oracle-section">
+          <div class="oracle-wrapper" onclick="flipOracleCard()">
+            <div class="card-inner" id="oracle-card-inner">
+              <div class="card-face card-front">
+                <div>
+                  <span>THE SOVEREIGN'S ORACLE</span>
+                  <h4 class="card-title">แตะเพื่อเปิดสปอตไลท์ชะตา</h4>
+                  <p class="card-summary">ชะตาวันนี้โดดเด่นด้วยพลังแห่งการตัดสินใจ</p>
+                </div>
+              </div>
+              <div class="card-face card-back">
+                <div>
+                  <span>ชะตาที่เผยเปิด</span>
+                  <h4 class="card-title" id="card-reveal-title">ไพ่ราชาผู้พิชิต</h4>
+                  <p class="card-summary" id="card-reveal-summary">ชะตาวันนี้โดดเด่นด้วยพลังแห่งการตัดสินใจ</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="oracle-details">
+            <h3 id="oracle-title-panel">รอดึงดูดพลังงานจากดวงดาว...</h3>
+            <p id="oracle-desc-panel">โปรดคลิกที่การ์ดทางซ้ายเพื่อขอรับคำแนะนำในการงานและคำแนะนำด้านความสัมพันธ์เพื่อขับเคลื่อนชีวิตให้ตรงตามอิทธิพลราศีสิงห์ในวันนี้</p>
+            <div class="oracle-meta" id="oracle-sub-details">
+              <div class="meta-panel">
+                <span class="meta-title">โอกาสงานและการงาน</span>
+                <p class="meta-copy" id="oracle-work-panel">---</p>
+              </div>
+              <div class="meta-panel">
+                <span class="meta-title">พลังความรักและสังคม</span>
+                <p class="meta-copy" id="oracle-love-panel">---</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="mayor-chat-box" class="chat-modal">
+      <div class="chat-card">
+        <div class="chat-header">
+          <div>
+            <p class="chat-title">ลอร์ด เลโอเนล (Lord Leonel)</p>
+            <small>นายกเทศมนตรีประจำเมืองผู้ใจกว้าง</small>
+          </div>
+          <button onclick="toggleMayorChat()" aria-label="Close chat">✕</button>
+        </div>
+
+        <div class="chat-body" id="chat-scroller">
+          <div class="chat-message">
+            <div class="bubble">ต้อนรับสหายผู้ทะเยอทะยานเข้าสู่ห้องบริหาร! ฉันยินดีให้คำแนะนำปรึกษาไม่ว่าจะเป็นทิศทางการพัฒนาความมั่นใจ การเป็นผู้นำ และการคุมธาตุไฟของเจ้า</div>
+          </div>
+        </div>
+
+        <div class="chat-input-wrap">
+          <input id="chat-input" class="chat-input" type="text" placeholder="พิมพ์คุยกับท่านเจ้าเมืองที่นี่...">
+          <button class="chat-send" onclick="sendChatMessage()">ส่งข้อความ</button>
+        </div>
+      </div>
+    </div>
+
+    <div data-include="components/footer.html"></div>
+  </div>
+
+  <!-- GDPR/PDPA Cookie Banner -->
+  <div id="cookie-banner" class="fixed bottom-0 left-0 right-0 z-[100] transform translate-y-full transition-transform duration-700 ease-in-out">
+      <div class="bg-slate-900 border-t border-slate-800 shadow-2xl p-4 sm:p-6 text-slate-100" style="font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;">
+          <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+              <div class="flex-1 text-center sm:text-left">
+                  <h3 class="text-sm font-semibold mb-1 flex items-center justify-center sm:justify-start gap-2">
+                      <i class="fa-solid fa-cookie-bite text-teal-400"></i> นโยบายการใช้คุกกี้ (Cookie Notice)
+                  </h3>
+                  <p class="text-xs text-slate-400 m-0">
+                      เว็บไซต์นี้ใช้คุกกี้เพื่อนำเสนอประสบการณ์ที่ดีที่สุดสำหรับคุณ การใช้งานเว็บไซต์นี้ต่อไปถือเป็นการยอมรับนโยบายการใช้งานคุกกี้ของเรา
+                      <a href="https://microtronic-thailand.github.io/privacy-policy/?lang=en" target="_blank" class="text-teal-400 hover:underline">อ่านรายละเอียดเพิ่มเติม</a>
+                  </p>
+              </div>
+              <div class="flex flex-wrap items-center justify-center sm:justify-end gap-3">
+                  <button id="btn-cookie-settings" class="text-xs font-medium text-slate-300 hover:text-white px-3 py-2 transition-colors border-0 bg-transparent">
+                      Cookies Settings
+                  </button>
+                  <button id="btn-cookie-reject" class="text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 hover:border-slate-600 px-4 py-2 rounded-lg transition-all">
+                      Reject All
+                  </button>
+                  <button id="btn-cookie-accept" class="text-xs font-medium bg-gradient-to-r from-teal-500 to-cyan-500 hover:from-teal-400 hover:to-cyan-400 text-slate-950 shadow-lg px-4 py-2 rounded-lg transition-all border-0">
+                      Accept All
+                  </button>
+                  <button id="btn-cookie-close" class="ml-2 text-slate-500 hover:text-slate-300 transition-colors border-0 bg-transparent">
+                      <i class="fa-solid fa-times"></i>
+                  </button>
+              </div>
+          </div>
+      </div>
+  </div>
+
+  <script>
+      // Cookie Banner Script
+      document.addEventListener('DOMContentLoaded', () => {
+          const banner = document.getElementById('cookie-banner');
+          const acceptBtn = document.getElementById('btn-cookie-accept');
+          const rejectBtn = document.getElementById('btn-cookie-reject');
+          const closeBtn = document.getElementById('btn-cookie-close');
+          const settingsBtn = document.getElementById('btn-cookie-settings');
+
+          if (!localStorage.getItem('cookies-accepted')) {
+              setTimeout(() => {
+                  banner.classList.remove('translate-y-full');
+              }, 1000);
+          }
+
+          const dismissBanner = () => {
+              banner.classList.add('translate-y-full');
+          };
+
+          acceptBtn.addEventListener('click', () => {
+              localStorage.setItem('cookies-accepted', 'true');
+              dismissBanner();
+          });
+
+          rejectBtn.addEventListener('click', () => {
+              localStorage.setItem('cookies-accepted', 'false');
+              dismissBanner();
+          });
+
+          closeBtn.addEventListener('click', dismissBanner);
+          settingsBtn.addEventListener('click', () => {
+              alert('ระบบการตั้งค่าคุกกี้กำลังถูกจัดเตรียม');
+          });
+      });
+  </script>
+</body>
+</html>
